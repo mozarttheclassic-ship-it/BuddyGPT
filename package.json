@@ -1,0 +1,16 @@
+{
+  "name": "buddygpt",
+  "version": "1.0.0",
+  "description": "A cute and friendly AI chat app called BuddyGPT!",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.3.1",
+    "node-fetch": "^3.3.2"
+  }
+}
